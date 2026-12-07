@@ -29,7 +29,7 @@ img {
   }
 }
 
-@media (max-width: 900px) {
+@media screen and (max-width: 900px) {
   .navbar {
     width: calc(100% - 40px);
   }
@@ -110,7 +110,7 @@ img {
   }
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
   .about-container {
     flex-direction: column;
     grid-template-columns: 1fr;
@@ -143,7 +143,7 @@ img {
   }
 }
 
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
   .hero-container {
     background-position: 60% center;
   }
