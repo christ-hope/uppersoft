@@ -2,7 +2,7 @@ img {
   max-width: 100%;
 }
 
-@media (max-width: 1024px) {
+@media screen and (max-width: 1024px) {
   .navbar {
     width: calc(100% - 60px);
   }
